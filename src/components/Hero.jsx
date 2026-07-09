@@ -45,24 +45,33 @@ export default function Hero() {
 
           <div className="px-6 py-8">
             <p className="mb-2 font-mono text-xs uppercase tracking-[0.3em] text-amber">
-              Frontend Developer
+              Software Engineer
             </p>
-            <h1 className="font-display text-4xl font-bold leading-[1.05] text-night-50 sm:text-5xl md:text-6xl">
+            <h1 className="font-display text-4xl font-bold leading-[1.05] text-night-50 sm:text-4xl md:text-5xl">
               <SplitFlap text="HEMRAJ PATIL" />
             </h1>
 
-            <div className="mt-8 font-mono text-sm">
+            <div className=" font-mono text-sm">
               <div className={ROW}>
-                <span className="text-night-300">FROM</span>
-                <span className="text-night-100">JavaScript (ES6+) · React.js</span>
+                <span className="text-night-300">ROLE</span>
+                <span className="text-night-100">Software Engineer — React.js · JavaScript (ES6+)</span>
               </div>
               <div className={ROW}>
-                <span className="text-night-300">TO</span>
-                <span className="text-night-100">Scalable, production-grade web apps</span>
+                <span className="text-night-300">DOMAIN</span>
+                <span className="inline-flex items-center gap-2 text-night-100">
+                  <span aria-hidden="true">✈</span>
+                  Airline · Travel-tech
+                </span>
               </div>
               <div className={ROW}>
                 <span className="text-night-300">STACK</span>
-                <span className="text-night-100">React · Tailwind CSS · Material‑UI · Axios</span>
+                <span className="text-night-100">
+                  JavaScript (ES6+) · React.js · HTML5 · CSS3 · Tailwind CSS · Material‑UI · Axios
+                </span>
+              </div>
+              <div className={ROW}>
+                <span className="text-night-300">TOOLS</span>
+                <span className="text-night-100">Git · GitHub · GitLab · JSON · XML</span>
               </div>
               <div className={ROW}>
                 <span className="text-night-300">STATUS</span>
@@ -76,7 +85,7 @@ export default function Hero() {
         </div>
 
         <p className="animate-rise delay-150 mx-auto mt-10 max-w-2xl text-balance text-center text-night-200 sm:text-lg">
-          2+ years building fast, accessible interfaces for flight-booking and fare-analytics platforms —
+          2+ years building fast, accessible interfaces for flight-booking and fare-analytics platforms -
           from component-based architecture to sub‑2s load times.
         </p>
 

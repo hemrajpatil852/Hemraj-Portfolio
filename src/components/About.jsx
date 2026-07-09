@@ -15,7 +15,7 @@ export default function About() {
             <p className="mt-5 leading-relaxed text-night-200">
               I'm a frontend developer with 2+ years of experience building scalable web applications
               with JavaScript (ES6+), React.js, and Tailwind CSS. Most of that time has been spent inside
-              the fast-moving world of travel tech — flight search, booking flows, and reservation systems
+              the fast-moving world of travel tech - flight search, booking flows, and reservation systems
               where performance and reliability aren't optional.
             </p>
             <p className="mt-4 leading-relaxed text-night-200">
@@ -27,7 +27,7 @@ export default function About() {
             <div className="mt-8 flex flex-wrap gap-3 font-mono text-xs uppercase tracking-widest text-night-300">
               <span className="rounded-sm border border-night-500/60 px-3 py-1.5">MCA, D.Y. Patil</span>
               <span className="rounded-sm border border-night-500/60 px-3 py-1.5">Pune, India</span>
-              <span className="rounded-sm border border-night-500/60 px-3 py-1.5">Employee of the Quarter</span>
+              {/* <span className="rounded-sm border border-night-500/60 px-3 py-1.5">Employee of the Quarter</span> */}
             </div>
           </div>
           <TerminalCard />

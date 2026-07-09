@@ -3,8 +3,13 @@ import { useRef } from 'react'
 const PROJECTS = [
   {
     code: 'PNQ → BOOK',
+    gate: 'GATE C',
     title: 'Flight Booking System',
     period: 'June 2024 — Present',
+    accent: 'from-teal to-teal/20',
+    dot: 'bg-teal',
+    chip: 'border-teal/30 bg-teal/5 text-teal hover:border-teal/70 hover:bg-teal/10',
+    visual: 'ticket',
     stack: ['React', 'Tailwind CSS', 'Material-UI', 'JSON', 'XML'],
     points: [
       'Built a flight booking interface using React, Tailwind CSS, and Material‑UI with real-time API integration.',
@@ -15,8 +20,13 @@ const PROJECTS = [
   },
   {
     code: 'PNQ → FARE',
+    gate: 'GATE D',
     title: 'FareX Analytics Dashboard',
     period: 'January 2026 — Present',
+    accent: 'from-amber to-amber/20',
+    dot: 'bg-amber',
+    chip: 'border-amber/30 bg-amber/5 text-amber hover:border-amber/70 hover:bg-amber/10',
+    visual: 'dashboard',
     stack: ['React', 'Redux Toolkit', 'Tailwind CSS', 'REST APIs', 'Axios'],
     points: [
       'Developed a responsive analytics dashboard with cards, charts, and data tables using React.js.',
@@ -52,45 +62,74 @@ function BoardingPass({ project }) {
       ref={cardRef}
       onMouseMove={handleMouseMove}
       onMouseLeave={handleMouseLeave}
-      className="grid overflow-hidden rounded-md border border-night-500/50 bg-night-800/50 shadow-lg shadow-black/20 transition-transform duration-200 ease-out will-change-transform sm:grid-cols-[1fr_180px]"
+      className="group overflow-hidden rounded-md border border-night-500/50 bg-night-800/50 shadow-lg shadow-black/20 transition-all duration-300 ease-out will-change-transform hover:border-night-400/70"
     >
-      <div className="p-6 sm:p-7">
-        <div className="mb-4 flex items-center justify-between font-mono text-[10px] uppercase tracking-widest text-night-400">
-          <span>Boarding pass</span>
-          <span>{project.period}</span>
-        </div>
-        <h3 className="font-display text-xl font-semibold text-night-50">{project.title}</h3>
-        <ul className="mt-4 space-y-2.5">
-          {project.points.map((point) => (
-            <li key={point} className="stub-divider pl-4 text-sm leading-relaxed text-night-200">
-              {point}
-            </li>
-          ))}
-        </ul>
-        <div className="mt-5 flex flex-wrap gap-2">
-          {project.stack.map((tech) => (
-            <span
-              key={tech}
-              className="rounded-sm border border-amber/30 bg-amber/5 px-2.5 py-1 font-mono text-[11px] text-amber"
-            >
-              {tech}
-            </span>
-          ))}
-        </div>
-      </div>
+      {/* accent bar, matches the Skills gate system */}
+      <div className={`h-[3px] w-full bg-gradient-to-r ${project.accent}`} />
 
-      <div className="relative flex flex-col items-center justify-center gap-3 border-t border-dashed border-night-500/60 bg-night-900/60 px-6 py-6 sm:border-l sm:border-t-0">
-        <span
-          aria-hidden="true"
-          className="absolute -left-2.5 -top-2.5 hidden h-5 w-5 rounded-full bg-night-900 sm:block"
-        />
-        <span
-          aria-hidden="true"
-          className="absolute -bottom-2.5 -left-2.5 hidden h-5 w-5 rounded-full bg-night-900 sm:block"
-        />
-        <span className="font-mono text-xs tracking-widest text-teal">{project.code}</span>
-        <div className="h-10 w-full bg-[repeating-linear-gradient(90deg,theme(colors.night.200)_0,theme(colors.night.200)_2px,transparent_2px,transparent_5px)] opacity-70" />
-        <span className="font-mono text-[10px] uppercase tracking-widest text-night-400">Class · Frontend</span>
+      <div className="grid sm:grid-cols-[1fr_180px]">
+        <div className="p-6 sm:p-7">
+          <div className="mb-4 flex items-center justify-between">
+            <span className="inline-flex items-center gap-2 rounded-sm border border-night-500/60 bg-night-900/60 px-2.5 py-1 font-mono text-[10px] uppercase tracking-widest text-night-300">
+              <span className={`h-1.5 w-1.5 rounded-full ${project.dot}`} />
+              {project.gate}
+            </span>
+            <span className="font-mono text-[10px] uppercase tracking-widest text-night-500">
+              {project.period}
+            </span>
+          </div>
+
+          <h3 className="font-display text-xl font-semibold text-night-50">{project.title}</h3>
+
+          <ul className="mt-4 space-y-2.5">
+            {project.points.map((point) => (
+              <li key={point} className="stub-divider pl-4 text-sm leading-relaxed text-night-200">
+                {point}
+              </li>
+            ))}
+          </ul>
+
+          <div className="mt-5 flex flex-wrap gap-2">
+            {project.stack.map((tech) => (
+              <span
+                key={tech}
+                className={`cursor-default rounded-sm border px-2.5 py-1 font-mono text-[11px] transition-all duration-200 hover:-translate-y-0.5 ${project.chip}`}
+              >
+                {tech}
+              </span>
+            ))}
+          </div>
+        </div>
+
+        <div className="relative flex flex-col items-center justify-center gap-3 border-t border-dashed border-night-500/60 bg-night-900/60 px-6 py-6 sm:border-l sm:border-t-0">
+          <span
+            aria-hidden="true"
+            className="absolute -left-2.5 -top-2.5 hidden h-5 w-5 rounded-full bg-night-900 sm:block"
+          />
+          <span
+            aria-hidden="true"
+            className="absolute -bottom-2.5 -left-2.5 hidden h-5 w-5 rounded-full bg-night-900 sm:block"
+          />
+          <span className="font-mono text-xs tracking-widest text-night-50">{project.code}</span>
+
+          {project.visual === 'dashboard' ? (
+            <div className="flex h-10 w-full items-end justify-center gap-1">
+              {[40, 65, 30, 85, 55, 70, 45].map((h, i) => (
+                <span
+                  key={i}
+                  style={{ height: `${h}%` }}
+                  className="w-2 origin-bottom rounded-t-sm bg-amber/60 transition-all duration-300 ease-out group-hover:bg-amber"
+                />
+              ))}
+            </div>
+          ) : (
+            <div className="h-10 w-full bg-[repeating-linear-gradient(90deg,theme(colors.night.200)_0,theme(colors.night.200)_2px,transparent_2px,transparent_5px)] opacity-70" />
+          )}
+
+          <span className="font-mono text-[10px] uppercase tracking-widest text-night-400">
+            {project.visual === 'dashboard' ? 'Live API Calls' : 'Class · Frontend'}
+          </span>
+        </div>
       </div>
     </div>
   )
@@ -101,9 +140,6 @@ export default function Projects() {
     <section id="projects" className="px-6 py-20">
       <div className="mx-auto max-w-6xl">
         <p className="font-mono text-xs uppercase tracking-widest text-amber">04 · Projects</p>
-        {/* <h2 className="mt-2 font-display text-2xl font-semibold text-night-50 sm:text-3xl">
-          Recent departures
-        </h2> */}
 
         <div className="mt-10 space-y-8">
           {PROJECTS.map((project) => (
