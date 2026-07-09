@@ -1,7 +1,7 @@
 const GROUPS = [
   {
     label: 'Frontend',
-    code: 'GATE A',
+    // code: 'GATE A',
     accent: 'from-teal to-teal/20',
     dot: 'bg-teal',
     chip: 'border-teal/30 bg-teal/5 text-teal hover:border-teal/70 hover:bg-teal/10',
@@ -9,7 +9,7 @@ const GROUPS = [
   },
   {
     label: 'Tools & Platforms',
-    code: 'GATE B',
+    // code: 'GATE B',
     accent: 'from-amber to-amber/20',
     dot: 'bg-amber',
     chip: 'border-amber/30 bg-amber/5 text-amber hover:border-amber/70 hover:bg-amber/10',
@@ -37,10 +37,10 @@ export default function Skills() {
 
               <div className="p-6">
                 <div className="mb-5 flex items-center justify-between">
-                  <span className="inline-flex items-center gap-2 rounded-sm border border-night-500/60 bg-night-800/60 px-2.5 py-1 font-mono text-[10px] uppercase tracking-widest text-night-300">
+                  {/* <span className="inline-flex items-center gap-2 rounded-sm border border-night-500/60 bg-night-800/60 px-2.5 py-1 font-mono text-[10px] uppercase tracking-widest text-night-300">
                     <span className={`h-1.5 w-1.5 rounded-full ${group.dot}`} />
                     {group.code}
-                  </span>
+                  </span> */}
                   <span className="font-mono text-[10px] uppercase tracking-widest text-night-500">
                     {String(group.items.length).padStart(2, '0')} skills
                   </span>

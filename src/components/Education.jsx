@@ -32,7 +32,7 @@ export default function Education() {
           <div className="border-b border-night-500/50 px-6 py-4">
             <span className="inline-flex items-center gap-2 rounded-sm border border-teal/40 bg-teal/5 px-3 py-1.5 font-mono text-xs uppercase tracking-widest text-teal">
               <span className="h-1.5 w-1.5 rounded-full bg-teal" />
-              Route history
+              Education history
             </span>
           </div>
 

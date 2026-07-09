@@ -7,7 +7,7 @@ export default function Hero() {
   return (
     <section
       id="top"
-      className="relative overflow-hidden bg-radar-grid bg-grid px-6 pb-20 pt-16 md:pt-24"
+      className="relative overflow-hidden bg-radar-grid bg-grid px-6 pb-20 pt-16 md:pt-18"
     >
       {/* Ambient glow + a plane drifting the width of the hero, behind everything */}
       <div className="pointer-events-none absolute inset-0 overflow-hidden" aria-hidden="true">

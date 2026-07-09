@@ -49,7 +49,7 @@ export default function Contact() {
   return (
     <section id="contact" className="px-6 py-20">
       <div className="mx-auto max-w-6xl">
-        <p className="font-mono text-xs uppercase tracking-widest text-amber">06 · Arrivals</p>
+        <p className="font-mono text-xs uppercase tracking-widest text-amber">06 · Contact</p>
 
         <div className="mt-6 overflow-hidden rounded-md border border-night-500/50 bg-night-800/40 shadow-lg shadow-black/20">
           {/* accent bar, matches other sections */}

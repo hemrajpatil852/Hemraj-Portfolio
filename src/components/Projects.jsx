@@ -3,7 +3,7 @@ import { useRef } from 'react'
 const PROJECTS = [
   {
     code: 'PNQ → BOOK',
-    gate: 'GATE C',
+    // gate: 'GATE C',
     title: 'Flight Booking System',
     period: 'June 2024 — Present',
     accent: 'from-teal to-teal/20',
@@ -20,7 +20,7 @@ const PROJECTS = [
   },
   {
     code: 'PNQ → FARE',
-    gate: 'GATE D',
+    // gate: 'GATE D',
     title: 'FareX Analytics Dashboard',
     period: 'January 2026 — Present',
     accent: 'from-amber to-amber/20',
@@ -70,10 +70,10 @@ function BoardingPass({ project }) {
       <div className="grid sm:grid-cols-[1fr_180px]">
         <div className="p-6 sm:p-7">
           <div className="mb-4 flex items-center justify-between">
-            <span className="inline-flex items-center gap-2 rounded-sm border border-night-500/60 bg-night-900/60 px-2.5 py-1 font-mono text-[10px] uppercase tracking-widest text-night-300">
+            {/* <span className="inline-flex items-center gap-2 rounded-sm border border-night-500/60 bg-night-900/60 px-2.5 py-1 font-mono text-[10px] uppercase tracking-widest text-night-300">
               <span className={`h-1.5 w-1.5 rounded-full ${project.dot}`} />
               {project.gate}
-            </span>
+            </span> */}
             <span className="font-mono text-[10px] uppercase tracking-widest text-night-500">
               {project.period}
             </span>
