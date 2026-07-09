@@ -1,0 +1,64 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  @apply bg-night-900 text-night-100 font-body antialiased;
+  background-image:
+    radial-gradient(circle at 20% 0%, rgba(94, 234, 212, 0.06), transparent 40%),
+    radial-gradient(circle at 85% 15%, rgba(242, 166, 90, 0.06), transparent 35%);
+}
+
+::selection {
+  background: #5EEAD4;
+  color: #0A0F1C;
+}
+
+/* Perforated edge on boarding-pass style project cards */
+.boarding-pass::before,
+.boarding-pass::after {
+  content: '';
+  position: absolute;
+  top: 50%;
+  transform: translateY(-50%);
+  width: 20px;
+  height: 20px;
+  background: #0A0F1C;
+  border-radius: 9999px;
+  z-index: 10;
+}
+.boarding-pass::before {
+  left: -10px;
+}
+.boarding-pass::after {
+  right: -10px;
+}
+
+.stub-divider {
+  border-left: 2px dashed rgba(124, 137, 163, 0.35);
+}
+
+.split-flap {
+  display: inline-block;
+  font-variant-numeric: tabular-nums;
+}
+
+/* focus visibility */
+a:focus-visible,
+button:focus-visible {
+  outline: 2px solid #5EEAD4;
+  outline-offset: 3px;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  * {
+    animation-duration: 0.001ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.001ms !important;
+    scroll-behavior: auto !important;
+  }
+}
